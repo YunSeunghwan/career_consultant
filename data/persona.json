@@ -1,0 +1,27 @@
+{
+    "name": "Yun",
+    "title": "SCM 자동화 엔지니어",
+    "years_of_experience": 2,
+    "company": "파나소닉 인더스트리",
+    "education": {
+        "degree": "석사",
+        "major": "물리학",
+        "university": "고베대학",
+        "research": "텐서 네트워크"
+    },
+    "tech_stack": [
+        "Python",
+        "SCM Automation",
+        "Machine Learning",
+        "수리 모델링"
+    ],
+    "core_values": [
+        "고연봉과 경제적 자유 (코스파 지향)",
+        "블랙박스를 뜯어보는 즐거움, 원리 이해 중심 업무",
+        "사람 관리보다 시스템 설계와 코딩 실무 유지"
+    ],
+    "pain_points": [
+        "현재 DX 업무와 최신 AI 에이전트 기술 사이의 간극에서 오는 불안",
+        "AI 시대에 단순 코더로 남을지도 모른다는 공포"
+    ]
+}

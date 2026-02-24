@@ -1,0 +1,18 @@
+{
+  "position": "Senior AI Agent Architect",
+  "domain": "SCM",
+  "company": "Test Company",
+  "location": "Remote / Singapore",
+  "salary_range": "SGD 130,000 - 190,000",
+  "role_overview": [
+    "자율적인 의사결정이 가능한 SCM 최적화 AI 에이전트 아키텍처 설계",
+    "LLM의 Hallucination을 방지하고 수리적 정확성을 보장하는 RAG 시스템 구축",
+    "단순 챗봇을 넘어 실제 물류 인프라와 상호작용하는 에이전트 워크플로우 개발"
+  ],
+  "requirements": {
+    "technical": ["Python", "PyTorch", "Vector Database", "ChromaDB", "Pinecone", "LangGraph"],
+    "domain": ["SCM", "물류", "제조 자동화"],
+    "academic": ["물리학", "수학", "기초 과학"],
+    "mindset": ["IC 지향", "기술 전문가", "실무 중심"]
+  }
+}
